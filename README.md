@@ -12,7 +12,7 @@
 👯 I’m looking to collaborate on Open Source backend systems and cloud-native applications.
 🤝 I’m looking for help with Kubernetes orchestration an CI/CD automation pipelines.
 💬 Ask me about Python, SQL, FastAPIs, Database Optimization, Django/FastAPI, and Cloud Integration.
-⚡ Fun fact: I treat debugging like solving a high-stakes puzzle, powered entirely by caffeine."
+⚡ Fun fact: I treat debugging like solving a high-stakes puzzle"
 ```
 
 <br clear="right"/>
