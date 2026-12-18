@@ -40,13 +40,6 @@
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" width="90%" />
-
-</div>
 
 ## 💡 Random Dev Quote
 
