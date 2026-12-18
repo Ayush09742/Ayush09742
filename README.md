@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:70a5fd&height=220&section=header&text=Tanishk%20Awasthi&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=💻%20Building%20the%20Future%20|%20One%20Commit%20at%20a%20Time&descSize=18&descAlignY=55&descAlign=50" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:8b0000&height=220&section=header&text=Tanishk%20Awasthi&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=💻%20Building%20the%20Future%20|%20One%20Commit%20at%20a%20Time&descSize=18&descAlignY=55&descAlign=50" width="100%" />
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/34180230/200117926-d89d1277-e7d9-499b-bb19-856a7e6a217a.gif" />
