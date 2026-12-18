@@ -39,3 +39,32 @@
 [![](https://komarev.com/ghpvc/?username=Ayush09742&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" width="90%" />
+
+</div>
+
+## 💡 Random Dev Quote
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Dev Quote" />
+
+</div>
+
+---
+
+<!-- ANIMATED FOOTER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:70a5fd&height=120&section=footer" width="100%" />
+
+<br/>
+
+<b>⭐ "Code. Learn. Improve. Repeat." ⭐</b>
+
+<br/><br/>
+
+</div>
