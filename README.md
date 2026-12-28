@@ -4,7 +4,7 @@
   <img src="https://user-images.githubusercontent.com/34180230/200117926-d89d1277-e7d9-499b-bb19-856a7e6a217a.gif" />
 </p> 
 
-# 💫 Tanishk  Awasthi
+# 💫 Tanishk Awasthi
 
 ```yaml
 🔭 I’m currently working on building scalable APIs and cloud-optimized backend services.
