@@ -7,7 +7,7 @@
 # 💫 Tanishk Awasthi
 
 ```yaml
-🔭 I’m currently working on building scalable APIs and cloud-optimized backend services.
+🔭 I’m currently working on  building scalable APIs and cloud-optimized backend services.
 🌱 I’m currently learning Advanced System Design,Docker containers, and AWS Cloud Architecture.
 👯 I’m looking to collaborate on Open Source backend systems and cloud-native applications.
 🤝 I’m looking for help with Kubernetes orchestration an CI/CD automation pipelines.
